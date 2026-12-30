@@ -51,7 +51,7 @@ export class OpenAITTSProvider implements TTSProvider {
 
     const response = await this.client.audio.speech.create({
       model: this.model,
-      voice: this.voice as 'alloy' | 'ash' | 'ballad' | 'coral' | 'echo' | 'fable' | 'onyx' | 'nova' | 'sage' | 'shimmer' | 'verse',
+      voice: this.voice,
       input: text,
       response_format: 'pcm',
       speed: 1.0,
@@ -71,7 +71,7 @@ export class OpenAITTSProvider implements TTSProvider {
 
     const response = await this.client.audio.speech.create({
       model: this.model,
-      voice: this.voice as 'alloy' | 'ash' | 'ballad' | 'coral' | 'echo' | 'fable' | 'onyx' | 'nova' | 'sage' | 'shimmer' | 'verse',
+      voice: this.voice,
       input: text,
       response_format: 'pcm',
       speed: 1.0,
